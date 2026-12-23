@@ -6,14 +6,14 @@
     <title>Akrit Woranithiphong</title>
     <meta
       name="description"
-      content="Akrit Woranithiphong — Independent machine learning researcher in Bangkok working on small neural networks, policy distillation, and pruning."
+      content="Akrit Woranithiphong — Independent researcher in Bangkok working on small neural networks, policy distillation and pruning."
     />
     <link rel="canonical" href="https://akritw.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Akrit Woranithiphong" />
     <meta
       property="og:description"
-      content="Independent machine learning researcher in Bangkok working on small neural networks, policy distillation, and pruning."
+      content="Akrit Woranithiphong — Independent researcher in Bangkok working on small neural networks, policy distillation and pruning."
     />
     <meta property="og:url" content="https://akritw.com/" />
     <!-- TAILWIND_STYLE -->
@@ -33,10 +33,9 @@
       <hr class="my-4 border-0 border-t border-neutral-400" />
 
       <p>
-        Independent machine learning researcher based in Bangkok, Thailand, working on small neural
-        networks, policy distillation, and pruning. I also run Pirc Consulting, a software
-        engineering firm building custom ERP and operational software, and teach part-time in the
-        KMITL&ndash;NIDA B.Eng. Financial Engineering program.
+        Independent researcher in Bangkok. Currently working on small neural networks, policy
+        distillation and pruning. Also Managing Director at Pirc Consulting and part-time adjunct
+        lecturer at KMITL-NIDA (B.Eng. Financial Engineering).
       </p>
 
       <hr class="my-4 border-0 border-t border-neutral-400" />
@@ -52,11 +51,14 @@
           <span class="text-neutral-600">[code (Dec 28)]</span>
         </p>
         <p class="pl-5 mt-1.5 text-[14.5px] leading-[1.55] text-neutral-800">
-          Measures single-pass chess playing strength from 5k to 979k stored weights using policy
-          distillation, weight reuse, and pruning with no tree search. At 8,499 weights (~20.9 KB in
-          fp16 with a 1-bit mask), the network matches Stockfish 1320; at 16,498 weights, it beats
-          Stockfish 1320 and matches Maia 1900; at 979k weights, it beats 3.8M&ndash;7.3M searchless
-          baselines and outscores Lc0's 20.2M network on puzzles.
+          Most chess engines search millions of positions, while chess networks without explicit
+          search contain tens to hundreds of millions of weights. Multiple previous attempts to
+          distill them down smaller to a few million parameters drop sharply in strength, making it
+          look like a network must reach a certain size to be able to play competently. We show
+          that is not always the case, and competent play holds up orders of magnitude smaller. At
+          8,499 weights, or about 20.9 KB in fp16 with a 1-bit mask, our network plays toe-to-toe
+          against Stockfish's lowest setting (1320). At 16,498 weights, our network decisively
+          beats Stockfish 1320 and plays toe-to-toe with Maia 1900.
         </p>
       </section>
 
