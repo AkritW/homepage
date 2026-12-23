@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akrit Woranithiphong</title>
+    <meta
+      name="description"
+      content="Akrit Woranithiphong — Independent machine learning researcher in Bangkok working on small neural networks, policy distillation, and pruning."
+    />
+    <link rel="canonical" href="https://akritw.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Akrit Woranithiphong" />
+    <meta
+      property="og:description"
+      content="Independent machine learning researcher in Bangkok working on small neural networks, policy distillation, and pruning."
+    />
+    <meta property="og:url" content="https://akritw.com/" />
+    <!-- TAILWIND_STYLE -->
+  </head>
+  <body class="bg-white text-black font-serif text-[15.5px] leading-[1.52] m-0">
+    <main class="max-w-[680px] px-6 sm:pl-12 sm:pr-8 py-8">
+      <header>
+        <h1 class="text-[26px] font-bold leading-tight text-black">Akrit Woranithiphong</h1>
+        <p class="mt-1.5">
+          Independent Researcher &middot; Bangkok, Thailand<br />
+          <a href="mailto:akritworanithiphong@gmail.com" class="text-[#0000ee] visited:text-[#551a8b] underline">akritworanithiphong@gmail.com</a>
+          &middot; <a href="https://github.com/AkritW" class="text-[#0000ee] visited:text-[#551a8b] underline">GitHub</a>
+          &middot; <a href="https://orcid.org/0009-0003-7200-2435" class="text-[#0000ee] visited:text-[#551a8b] underline">ORCID</a>
+        </p>
+      </header>
+
+      <hr class="my-4 border-0 border-t border-neutral-400" />
+
+      <p>
+        Independent machine learning researcher based in Bangkok, Thailand, working on small neural
+        networks, policy distillation, and pruning. I also run Pirc Consulting, a software
+        engineering firm building custom ERP and operational software, and teach part-time in the
+        KMITL&ndash;NIDA B.Eng. Financial Engineering program.
+      </p>
+
+      <hr class="my-4 border-0 border-t border-neutral-400" />
+
+      <section id="preprints">
+        <h2 class="text-[18px] font-bold text-black mt-5 mb-2">Preprints</h2>
+        <p>
+          <strong class="font-bold">Tiny Chess Networks Without Explicit Search.</strong>
+          Akrit Woranithiphong.
+          <em class="italic">December 2026.</em><br />
+          <span class="text-neutral-600">[arXiv (Dec 29)]</span>
+          [<a href="https://chess.akritw.com" class="text-[#0000ee] visited:text-[#551a8b] underline">demo</a>]
+          <span class="text-neutral-600">[code (Dec 28)]</span>
+        </p>
+        <p class="pl-5 mt-1.5 text-[14.5px] leading-[1.55] text-neutral-800">
+          Measures single-pass chess playing strength from 5k to 979k stored weights using policy
+          distillation, weight reuse, and pruning with no tree search. At 8,499 weights (~20.9 KB in
+          fp16 with a 1-bit mask), the network matches Stockfish 1320; at 16,498 weights, it beats
+          Stockfish 1320 and matches Maia 1900; at 979k weights, it beats 3.8M&ndash;7.3M searchless
+          baselines and outscores Lc0's 20.2M network on puzzles.
+        </p>
+      </section>
+
+      <section id="teaching">
+        <h2 class="text-[18px] font-bold text-black mt-5 mb-2">Teaching</h2>
+        <ul class="list-disc pl-6 space-y-1.5">
+          <li>
+            <strong class="font-bold">Adjunct Lecturer (Part-Time)</strong>,
+            <em class="italic">FN 7108: Financial Technology</em> (4th-year B.Eng. undergraduate),
+            KMITL&ndash;NIDA Double Degree Program in Financial Engineering, Dec 2026&ndash;Present.
+          </li>
+          <li>
+            <strong class="font-bold">Teaching Assistant</strong>,
+            <em class="italic">Application Development and Design</em> (Intersession),
+            Chulalongkorn University, Jul 2024.
+          </li>
+        </ul>
+      </section>
+
+      <section id="software">
+        <h2 class="text-[18px] font-bold text-black mt-5 mb-2">Selected Software &amp; Open Source</h2>
+        <ul class="list-disc pl-6 space-y-1.5">
+          <li>
+            <strong class="font-bold">tiny-chess-networks</strong> <span class="text-neutral-600">(code Dec 28)</span> &mdash;
+            training, Rust rules, ONNX export, and client-side WASM browser demo
+            (<a href="https://chess.akritw.com" class="text-[#0000ee] visited:text-[#551a8b] underline">chess.akritw.com</a>).
+          </li>
+          <li>
+            <a href="https://github.com/AkritW/ed25519_tutorials" class="text-[#0000ee] visited:text-[#551a8b] underline">ed25519_tutorials</a> &mdash;
+            interactive Jupyter Notebook edition of the Ed25519 elliptic curve cryptography tutorials.
+          </li>
+          <li>
+            <a href="https://github.com/coinstudent2048/verklebp" class="text-[#0000ee] visited:text-[#551a8b] underline">verklebp</a> &mdash;
+            contributor to a Verkle Tree + inner product argument (IPA) prototype (Monero Research Lab, 2021&ndash;2022).
+          </li>
+        </ul>
+      </section>
+
+      <hr class="my-4 border-0 border-t border-neutral-400" />
+
+      <footer>
+        <p class="text-[13px] text-neutral-600">Last modified: December 2026.</p>
+      </footer>
+    </main>
+  </body>
+</html>
