@@ -27,18 +27,18 @@ if (proc.exitCode !== 0) {
 const css = readFileSync(tmpCss, "utf8").trim();
 rmSync(tmpCss, { force: true });
 
-const template = readFileSync(join(root, "src/index.html"), "utf8");
 const marker = "<!-- TAILWIND_STYLE -->";
-if (!template.includes(marker)) {
-  throw new Error(`Missing ${marker} in src/index.html`);
+for (const page of ["index.html", "404.html"]) {
+  const template = readFileSync(join(root, "src", page), "utf8");
+  if (!template.includes(marker)) {
+    throw new Error(`Missing ${marker} in src/${page}`);
+  }
+  const html = template.replace(marker, `<style>${css}</style>`);
+  writeFileSync(join(distDir, page), html);
+  console.log(`Built dist/${page} (${html.length} bytes)`);
 }
-
-const html = template.replace(marker, `<style>${css}</style>`);
-writeFileSync(join(distDir, "index.html"), html);
 
 const headersSrc = join(root, "src/_headers");
 if (existsSync(headersSrc)) {
   copyFileSync(headersSrc, join(distDir, "_headers"));
 }
-
-console.log(`Built dist/index.html (${html.length} bytes)`);
